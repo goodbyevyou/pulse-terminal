@@ -4,7 +4,7 @@
 
 Experimental native Linux terminal based on Xfce Terminal, written in C with GTK3 and VTE. Includes a sidebar for TCP listeners, applications, processes, activity, languages and CPU/RAM. Ctrl+Shift+B toggles the sidebar.
 
-**Status:** v0.1.0-alpha, internal V11.7 reference, locally tested on Pentoo. Updated archive uploaded by the maintainer; exact byte match to the reviewed local archive remains unverified. Clean-clone build pending.
+**Status:** v0.1.0-alpha, internal V11.7 reference, locally tested on Pentoo. Published terminal-window.c and terminal-screen.c verified byte-for-byte against the local V11.7 source. Clean-clone build pending.
 
 ## Install locally
 ```sh
