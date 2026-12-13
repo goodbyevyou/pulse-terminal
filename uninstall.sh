@@ -8,4 +8,6 @@ if [[ ! -f "$launcher" ]] || ! grep -Fxq '# PULSE Terminal local launcher' "$lau
 fi
 rm -- "$launcher"
 rm -rf -- "$prefix"
+data="${XDG_DATA_HOME:-$HOME/.local/share}"
+rm -f -- "$data/applications/pulse-terminal.desktop" "$data/icons/hicolor/scalable/apps/pulse-terminal.svg"
 echo "PULSE removed. Shared Xfce preferences preserved."
