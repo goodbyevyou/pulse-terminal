@@ -2,7 +2,7 @@
 
 Terminal nativa experimental para Linux, basada en Xfce Terminal. Integra monitorización de servidores TCP, aplicaciones, procesos, actividad, lenguajes, CPU y RAM. Ctrl+Shift+B oculta el panel.
 
-**Estado:** v0.1.0-alpha, revisión interna de referencia V11.7, probada localmente en Pentoo. Archivo actualizado subido por el mantenedor; coincidencia exacta con el archivo local revisado pendiente de verificar. Compilación limpia pendiente.
+**Estado:** v0.1.0-alpha, revisión interna de referencia V11.7, probada localmente en Pentoo. Los archivos publicados terminal-window.c y terminal-screen.c coinciden byte por byte con el código local V11.7. Compilación limpia pendiente.
 
 ## Instalación local
 ```sh
