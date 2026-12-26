@@ -20,3 +20,7 @@ V11.7 includes X11 window-based application detection, static process states, CP
 [Español](README.es.md) · [Technical documentation](https://github.com/goodbyevyou/pulse-terminal-docs)
 
 Upstream: https://gitlab.xfce.org/apps/xfce4-terminal — independent experimental fork, not an official Xfce product. Original copyright notices and GPL-2.0-or-later licensing apply.
+
+## AI-use notice / Aviso de uso por IA
+
+[AI-use policy / Política de uso por IA](AI-USE-POLICY.md). No change to existing GPL or third-party license terms.
